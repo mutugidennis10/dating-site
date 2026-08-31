@@ -1,0 +1,6 @@
+{
+  "name": "Aura - Intentional Dating Strategy & MVP Platform",
+  "description": "Product strategy framework, interactive MVP prioritization matrix, and live compatibility matching prototype for an intentional dating platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
